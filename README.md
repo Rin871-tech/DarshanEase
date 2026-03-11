@@ -1,73 +1,95 @@
-# Welcome to your Lovable project
+Darshan Ticket Booking App & DarshanEase
+Darshan is a comprehensive travel ecosystem designed to bridge the gap between transit and spiritual journeys. While the core app handles seamless bookings for Buses, Trains, and Flights, the DarshanEase module specifically revolutionizes temple visits by digitizing the slot reservation process.
 
-## Project info
+🌟 Key Features
+🚌 Unified Travel Booking
+Multi-Modal Transit: Search and book tickets for buses, trains, and flights in one interface.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+Real-time Availability: Live updates on seat availability and pricing.
 
-## How can I edit this code?
+Digital Itinerary: View your entire journey—from flight to temple gate—in one dashboard.
 
-There are several ways of editing your application.
+🛕 DarshanEase (Spiritual Module)
+Slot Management: Browse available time slots for Darshan at various temples.
 
-**Use Lovable**
+Pooja Selection: Select and pay for specific rituals or special entry passes.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+QR-Based Entry: Instant digital tickets to bypass traditional physical queues.
 
-Changes made via Lovable will be committed automatically to this repo.
+Advance Planning: Secure preferred timings from the comfort of your home.
 
-**Use your preferred IDE**
+🛠️ Tech Stack
+Frontend:
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+React.js: For a dynamic, single-page user experience.
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+JavaScript (ES6+): Core logic and interactivity.
 
-Follow these steps:
+CSS / CSS Frameworks: Styled with modern frameworks (Tailwind/Bootstrap) for a mobile-first approach.
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+Backend:
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+Node.js & Express.js: Scalable server-side architecture to handle high-traffic booking volumes.
 
-# Step 3: Install the necessary dependencies.
-npm i
+MongoDB: Flexible NoSQL database for managing diverse ticket types (Transit vs. Temple).
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+🚀 Getting Started
+Prerequisites
+Node.js (v16 or higher)
+
+MongoDB Atlas account or local installation
+
+NPM or Yarn
+
+Installation
+Clone the repository:
+
+Bash
+git clone https://github.com/your-username/darshan-booking-app.git
+cd darshan-booking-app
+Install Backend Dependencies:
+
+Bash
+cd backend
+npm install
+Install Frontend Dependencies:
+
+Bash
+cd ../frontend
+npm install
+Environment Variables:
+Create a .env file in the root of the backend folder and add:
+
+Code snippet
+PORT=5000
+MONGO_URI=your_mongodb_connection_string
+JWT_SECRET=your_secret_key
+Run the Application:
+
+Bash
+# From the root directory (if using concurrently) or separately:
 npm run dev
-```
+📊 System Architecture
+The application follows the MVC (Model-View-Controller) pattern:
 
-**Edit a file directly in GitHub**
+Models: Define schemas for Users, Transit Tickets, and Darshan Slots.
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+Views: React components providing an intuitive booking UI.
 
-**Use GitHub Codespaces**
+Controllers: Express logic for handling payments, slot validation, and ticket generation.
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+🤝 Contributing
+Contributions are what make the open-source community such an amazing place to learn, inspire, and create.
 
-## What technologies are used for this project?
+Fork the Project.
 
-This project is built with:
+Create your Feature Branch (git checkout -b feature/AmazingFeature).
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+Commit your Changes (git commit -m 'Add some AmazingFeature').
 
-## How can I deploy this project?
+Push to the Branch (git push origin feature/AmazingFeature).
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+Open a Pull Request.
 
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+📄 License
+Distributed under the MIT License. See LICENSE for more information.
